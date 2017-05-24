@@ -1,5 +1,5 @@
 * **Situation**: Application features.  
-* **Task**: Not enough time to implement all features.  
+* **Task**: Implement all business application features in a limited time.  
 * **Action**: Trying to implement base CRUD operations and base user inteface.  
 * **Result**: Many features remained unimplemented.  
 
