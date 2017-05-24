@@ -30,3 +30,10 @@
 * **Task**: DataContext for Tab is load during the first opening. So, if you remove entity from one tab, it still remains on the another tab.  
 * **Action**: Used MouseLeftButtonDown event for Labels in Tab's headers. Handlers for this event provides loading DataContext for specified tab during click on it's header.  
 * **Result**: DataContext started correctly updated.  
+
+***
+
+* **Situation**: Store admin's password.  
+* **Task**: Create secure storage for administrators passwors, where anyone can view password even if has access to database.  
+* **Action**: Passwords store in SQL Server database table in hashed view. Used SHA1Managed class for hashing passwords, because SHA1 is more secure than MD5.  
+* **Result**: No one can view passwords, even password's owner.  
